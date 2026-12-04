@@ -6,7 +6,7 @@ bajada: Economía en recesión, desempleo en 10 %, felicidad en mínimo históri
 imagen: /assets/uploads/pasted-image-1796408573073.png
 imagen_alt: ''
 imagen_credito: ''
-destacado: false
+destacado: true
 borrador: false
 ---
 
