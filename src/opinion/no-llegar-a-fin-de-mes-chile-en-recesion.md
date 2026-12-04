@@ -3,7 +3,7 @@ title: 'No llegar a fin de mes: Chile en recesión'
 date: 2026-12-04T15:17:00
 autor: greidys-herde-chacon
 bajada: Economía en recesión, desempleo en 10 %, felicidad en mínimo histórico y alzas que no dan tregua. La crisis económica que atraviesa Chile es, al mismo tiempo, una crisis de salud mental.
-imagen: /assets/uploads/pasted-image-1796408573073.png
+imagen: /assets/uploads/pasted-image-1796409121177.png
 imagen_alt: ''
 imagen_credito: ''
 destacado: true
