@@ -10,8 +10,6 @@ destacado: true
 borrador: false
 ---
 
-**Justicia ambiental sin centralismo: lo que el Choapa viene advirtiendo.**
-
 Para comprender la preocupación que hoy existe en torno al río Mapocho, es necesario mirar también hacia otros territorios donde la relación entre actividad minera, ecosistemas frágiles y comunidades locales lleva años generando debate. Y no hay que ir demasiado lejos para encontrar un ejemplo: en nuestra provincia del Choapa, particularmente en el valle alto de Salamanca, esta discusión forma parte de una realidad territorial que las comunidades vienen planteando desde hace décadas: ¿cómo garantizar la protección del agua y de los ecosistemas de nuestra cuenca frente a los riesgos asociados a actividades productivas mineras de gran escala, particularmente las vinculadas a Minera Los Pelambres?
 
 La situación del Choapa no puede analizarse únicamente a partir de eventos puntuales. Existe una preocupación ambiental acumulada, expresada en antecedentes históricos, procesos administrativos, acciones judiciales y demandas ciudadanas relacionadas con la calidad del agua, la protección de los suelos agrícolas y la conservación de los ecosistemas asociados a nuestra cuenca.
@@ -37,7 +35,7 @@ La contingencia que afecta al río Mapocho, a raíz del episodio de contaminaci�
 Cuando una alteración en la calidad del agua afecta a grandes centros urbanos, la preocupación adquiere rápidamente connotación pública y se transforma en materia de discusión nacional. Sin embargo, cuando situaciones de preocupación ambiental ocurren en territorios rurales, como el Choapa, suelen recibir mucha menos atención, permanecen fuera del debate público y no generan el mismo interés mediático, institucional y ciudadano. Esta diferencia de visibilidad no significa que sus consecuencias sean menos relevantes. Por el contrario, comprometen directamente actividades agrícolas, ecosistemas, economías locales y, especialmente, la confianza de comunidades cuya vida y producción dependen estrechamente del agua.
 
 Aquí es donde la justicia ambiental adquiere una dimensión territorial y política. Significa reconocer que el valor del agua y del medio ambiente no depende del lugar donde ocurre una emergencia ni de la cantidad de habitantes que podrían verse afectados. Todas las comunidades tienen el mismo derecho a vivir en un medio ambiente libre de contaminación, acceder a agua de calidad y recibir la misma atención y protección por parte de las instituciones del Estado.
- 
+
 **La necesidad de una gestión preventiva de cuencas**
 
 Frente a este escenario, el desafío es avanzar hacia una política efectiva de Gestión Integrada de Cuencas Hidrográficas. Esto requiere, antes que nada, voluntad política para comprender que la protección del agua no puede depender exclusivamente de respuestas reactivas frente a una emergencia.
